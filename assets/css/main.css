@@ -1525,8 +1525,8 @@ section.contact-us .right-info ul li span {
   background: red;
   color: white;
   position: fixed;
-    visibility: hidden; 
-    opacity: 0;  
+  visibility: hidden; 
+  opacity: 0;  
   right: 15px;
   bottom: 15px;
   z-index: 99999;
@@ -1538,8 +1538,8 @@ section.contact-us .right-info ul li span {
 }
 
 .scroll-top i {
-  font-size: 24px;
-  color: black;
+  font-size: 20px;
+  color: white;
   line-height: 0;
 }
 
@@ -2169,7 +2169,7 @@ responsive
   /* min-height: 962px; */
   box-sizing: border-box;
   background-color: #fff;
-  font-family: 'Montserrat', sans-serif;
+  /* font-family: 'Montserrat', sans-serif; */
 }
 
 .section-header {
@@ -2193,12 +2193,14 @@ responsive
 
 .title-prefix {
   color: #1e1e1e;
-  font: 700 24px Montserrat, sans-serif;
+  font-weight: 700;
+  font-size: 24px;
 }
 
 .main-title {
   color: #ff0000;
-  font: 700 40px Montserrat, sans-serif;
+  font-weight: 700;
+  font-size: 40px;
   margin: 0;
 }
 
@@ -2736,15 +2738,15 @@ responsive
       lightgray 50% / cover no-repeat;
 }
 
-.section-title {
+.news-section-title {
   color: #fff;
   text-transform: uppercase;
-  font: 400 25px Montserrat;
 }
 
-.title-text {
+.news-title-text {
   color: rgba(255, 255, 255, 1);
-  font: 400 25px Montserrat, -apple-system, Roboto, Helvetica, sans-serif;
+  font-weight: 400;
+  font-size: 25px;
 }
 
 .news-container {
@@ -2805,24 +2807,25 @@ responsive
 .news-headline {
   width: 312px;
   color: #1e1e1e;
-  font: 400 20px Montserrat;
+
 }
 
 .headline-text {
   color: rgba(30, 30, 30, 1);
-  font: 400 20px Montserrat, -apple-system, Roboto, Helvetica, sans-serif;
+  font-weight: 400;
+  font-size: 25px;
 }
 
 .news-date {
   width: 312px;
   color: #f00;
   text-transform: uppercase;
-  font: 400 16px Montserrat;
 }
 
 .date-text {
   color: rgba(255, 0, 0, 1);
-  font: 400 16px Montserrat, -apple-system, Roboto, Helvetica, sans-serif;
+  font-weight: 400;
+  font-size: 16px;
 }
 
 /* end news section */
@@ -2874,7 +2877,6 @@ responsive
   top: 50%;
   transform: translate(-50%, -50%);
   font: 400 200px/173px "Times New Roman", serif;
-  margin: 0;
 }
 
 @media (max-width: 991px) {
@@ -2905,8 +2907,8 @@ responsive
   top: 50%;
   transform: translateY(-50%); */
   color: #fff;
-  font: 400 20px "Montserrat", sans-serif;
-  /* margin: 0; */
+  font-weight: 400;
+  font-size: 20px;
 }
 
 @media (max-width: 991px) {
@@ -2932,7 +2934,7 @@ responsive
 
 /* about us section */
 .key-activities-section {
-  font-family: Montserrat, -apple-system, Roboto, Helvetica, sans-serif;
+  /* font-family: Montserrat, -apple-system, Roboto, Helvetica, sans-serif; */
   /* padding: 50px 131px; */
 }
 
@@ -3301,7 +3303,8 @@ responsive
 .process-title {
   color: #fff;
   text-align: center;
-  font: 700 20px Montserrat, -apple-system, Roboto, Helvetica, sans-serif;
+  font-weight: 700;
+  font-size: 20px;
   margin: 0;
 }
 
@@ -3351,7 +3354,8 @@ responsive
 .step-number {
   color: #c3c3c3;
   text-align: center;
-  font: 400 40px Montserrat, -apple-system, Roboto, Helvetica, sans-serif;
+  font-weight: 400;
+  font-size: 40px;
 }
 
 @media (max-width: 991px) {
@@ -3438,12 +3442,14 @@ responsive
   flex: 1 0 0;
   color: #fff;
   text-align: center;
-  font: 500 20px Montserrat;
+  font-weight: 500;
+  font-size: 20px;
 }
 
 .position-text {
   color: rgba(255, 255, 255, 1);
-  font: 400 20px Montserrat, -apple-system, Roboto, Helvetica, sans-serif;
+  font-weight: 400;
+  font-size: 20px;
 }
 
 @media (max-width: 991px) {
@@ -3522,7 +3528,8 @@ responsive
   align-self: stretch;
   color: #fff;
   text-align: center;
-  font: 700 20px Montserrat, -apple-system, Roboto, Helvetica, sans-serif;
+  font-weight: 700;
+  font-size: 20px;
 }
 
 @media (max-width: 991px) {
@@ -3559,7 +3566,8 @@ responsive
   margin: 0;
   flex: 1 0 0;
   color: #1d1d1d;
-  font: 400 20px Montserrat, -apple-system, Roboto, Helvetica, sans-serif;
+  font-weight: 400;
+  font-size: 20px;
 }
 
 @media (max-width: 991px) {
@@ -3596,7 +3604,8 @@ responsive
   margin: 0;
   flex: 1 0 0;
   color: #f00;
-  font: 400 20px Montserrat, -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 400;
+  font-size: 20px;
 }
 
 @media (max-width: 991px) {
@@ -3787,7 +3796,8 @@ responsive
 
 .location-title {
     color: rgba(30, 30, 30, 1);
-    font: 700 30px Montserrat, -apple-system, Roboto, Helvetica, sans-serif;
+    font-weight: 700;
+    font-size: 30px;
     margin: 0;
     line-height: 1.2;
 }
@@ -3805,7 +3815,8 @@ responsive
 .location-description {
     color: rgba(30, 30, 30, 1);
     margin-top: 41px;
-    font: 400 18px Montserrat, -apple-system, Roboto, Helvetica, sans-serif;
+    font-weight: 400;
+    font-size: 18px;
     line-height: 1.5;
 }
 
@@ -3858,7 +3869,7 @@ responsive
 /* Bengaluru Section Styles */
 .bengaluru-section {
     /* margin-top: 104px; */
-    font-family: Montserrat, -apple-system, Roboto, Helvetica, sans-serif;
+    /* font-family: Montserrat, -apple-system, Roboto, Helvetica, sans-serif; */
     color: rgba(30, 30, 30, 1);
 }
 
@@ -3920,7 +3931,7 @@ responsive
 
 .content-section {
   /* display: flex; */
-  width: 70%;
+  /* width: 70%; */
   /* padding-right: 30px;
   flex-direction: column;
   align-items: center;
@@ -3934,7 +3945,7 @@ responsive
 }
 
 .facility-title {
-  font: 700 40px Montserrat;
+  font: 700 40px;
   margin: 0;
 }
 
@@ -3954,7 +3965,7 @@ responsive
 .description-text {
   color: #fff;
   text-align: justify;
-  font: 400 16px Montserrat;
+  font: 400 16px;
   /* line-height: 1.5; */
 }
 
@@ -4082,7 +4093,7 @@ responsive
   /* justify-content: space-between;
   align-items: center; */
   height: 67px;
-  font-family: Montserrat, sans-serif;
+  /* font-family: Montserrat, sans-serif; */
   margin-top: 6.2rem;
   position: fixed;
   z-index: 100;
@@ -4340,18 +4351,19 @@ responsive
   align-self: stretch;
   color: #fff;
   position: relative;
-  font: 400 24px Montserrat;
+  font-weight: 400;
+  font-size: 24px;
 }
 
 .section-title {
   color: rgba(255, 255, 255, 1);
-  font: 400 24px Montserrat, -apple-system, Roboto, Helvetica, sans-serif;
+  font-size:24px;
   font-weight: 400;
   margin: 0;
 }
 .section-text{
   color: white;
-  font: 400 16px Montserrat, -apple-system, Roboto, Helvetica, sans-serif;
+  font-size:16px;
   font-weight: 400;
 }
 
@@ -4382,12 +4394,14 @@ responsive
   color: #000;
   text-align: justify;
   position: relative;
-  font: 400 20px Montserrat;
+  font-weight: 400;
+  font-size: 20px;
 }
 
 .capability-text {
   color: rgba(0, 0, 0, 1);
-  font: 400 16px Montserrat, -apple-system, Roboto, Helvetica, sans-serif;
+  font-weight: 400;
+  font-size: 16px;
   /* margin: 0; */
 }
 
@@ -4492,7 +4506,8 @@ responsive
   left: 30%;
   width: 195px;
   height: 29px;
-  font: 400 24px Montserrat;
+  font-weight: 400;
+  font-size: 24px;
 }
 
 @media (max-width: 991px) {
@@ -4519,7 +4534,8 @@ responsive
 
 .section-title {
   color: rgba(255, 255, 255, 1);
-  font: 400 20px Montserrat, -apple-system, Roboto, Helvetica, sans-serif;
+  font-weight: 400;
+  font-size: 20px;
 }
 
 .first-paragraph {
@@ -4532,11 +4548,12 @@ responsive
   top: 39px;
   height: 264px;
   padding-right: 83px;
-  font: 400 20px Montserrat;
+  font-weight: 400;
+  font-size: 20px;
 }
 .first-paragraph-heading-text{
   color: red;
-  font: 400 28px Montserrat, -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 28px;
   font-weight: 600; 
   margin-bottom: 1rem;
 }
@@ -4548,7 +4565,8 @@ responsive
 
 .first-paragraph-text {
   color: rgba(0, 0, 0, 1);
-  font: 400 16px Montserrat, -apple-system, Roboto, Helvetica, sans-serif;
+  font-weight: 400;
+  font-size: 16px;
 }
 
 .second-paragraph {
@@ -4561,12 +4579,14 @@ responsive
   top: 300px;
   height: 192px;
   padding-right: 83px;
-  font: 400 16px Montserrat;
+  font-weight: 400;
+  font-size: 16px;
 }
 
 .second-paragraph-text {
   color: rgba(0, 0, 0, 1);
-  font: 400 16px Montserrat, -apple-system, Roboto, Helvetica, sans-serif;
+  font-weight: 400;
+  font-size: 16px;
 }
 
 
@@ -4618,7 +4638,8 @@ responsive
 .section-title {
   color: rgba(255, 255, 255, 1);
   align-self: center;
-  font: 400 24px Montserrat, -apple-system, Roboto, Helvetica, sans-serif;
+  font-weight: 400;
+  font-size: 24px;
   margin: 0;
 }
 
@@ -4680,7 +4701,7 @@ responsive
   flex-direction: column;
   align-items: center;
   width: 100%;
-  padding: 46px 80px 103px;
+  padding: 47px 80px 103px;
 }
 
 @media (max-width: 991px) {
@@ -4693,7 +4714,8 @@ responsive
 .customers-section .section-title {
   color: rgba(255, 255, 255, 1);
   align-self: center;
-  font: 400 24px Montserrat, -apple-system, Roboto, Helvetica, sans-serif;
+  font-weight: 400;
+  font-size: 24px;
   margin: 0;
 }
 
@@ -4822,7 +4844,8 @@ responsive
 }
 
  .section-header-instal {
-  font: 400 24px Montserrat, -apple-system, Roboto, Helvetica, sans-serif;
+  font-weight: 400;
+  font-size: 24px;
   margin: 0;
 } 
 
@@ -4834,8 +4857,8 @@ responsive
 }
 
 .primary-image {
-  aspect-ratio: 1.29;
-  object-fit: contain;
+  /* aspect-ratio: 1.29;
+  object-fit: contain; */
   object-position: center;
   width: 100%;
 }
@@ -4847,8 +4870,8 @@ responsive
 }
 
 .secondary-image {
-  aspect-ratio: 0.96;
-  object-fit: contain;
+  /* aspect-ratio: 0.96;
+  object-fit: contain; */
   object-position: center;
   width: 100%;
   /* margin-top: 20px; */
@@ -4887,9 +4910,9 @@ responsive
 }
 
 .hero-image {
-  aspect-ratio: 2;
+  /* aspect-ratio: 2;
   object-fit: contain;
-  object-position: center;
+  object-position: center; */
   width: 100%;
 }
 
@@ -4946,9 +4969,9 @@ responsive
 }
 
 .grid-image {
-  aspect-ratio: 1.1;
-  object-fit: contain;
-  object-position: center;
+  /* aspect-ratio: 1.1; */
+  /* object-fit: contain; */
+  /* object-position: center; */
   width: 100%;
   flex-grow: 1;
 }
@@ -5013,7 +5036,8 @@ responsive
 .section-title-homeland {
   color: rgba(255, 255, 255, 1);
   align-self: center;
-  font: 400 30px Montserrat, -apple-system, Roboto, Helvetica, sans-serif;
+  font-weight: 400;
+  font-size: 30px;
   margin: 0;
 }
 
@@ -5065,11 +5089,13 @@ responsive
 .section-title-manu{
   color: rgba(255, 255, 255, 1);
     align-self: center;
-    font: 400 22px Montserrat, -apple-system, Roboto, Helvetica, sans-serif;
+    font-weight: 400;
+    font-size: 22px;
 }
 .section-title-manufacturing{
   color: rgba(255, 255, 255, 1);
-  font: 400 30px Montserrat, -apple-system, Roboto, Helvetica, sans-serif;
+  font-weight: 400;
+  font-size: 30px;
 }
 .partners-grid-manufacturing{
   margin-top: 34px;
@@ -5147,4 +5173,59 @@ responsive
 }
 
 /* end our aviation page */
+
+/* naval and maritime page */
+
+.services-titel{
+  color: red !important;
+  font-weight: 600;
+ }
+
+ .list {
+  width: 100%;
+  display: block;
+  margin-bottom: 20px;
+  padding-left: 20px;
+  color: white;
+}
+
+
+.list li {
+  color: white!important;
+  margin: 0;
+  padding: 4px 0;
+}
+
+.customer-title{
+  color: red !important;
+  padding-left: 0px;
+  font-weight: 600;
+}
+
+.pdf {
+  padding: 0;
+  margin-top: 20px;
+}
+
+.pdf li {
+  padding: 8px 0;
+  list-style-type: none;
+}
+
+.pdf li:before {
+  content: '';
+  background-image: url(https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/PDF_file_icon.svg/833px-PDF_file_icon.svg.png);
+  background-size: contain;
+  background-repeat: no-repeat;
+  padding: 6px 12px;
+  margin-right: 15px;
+}
+/* end naval and maritime page  */
+
+
+
+
+
+
+
 
